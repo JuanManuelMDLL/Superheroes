@@ -1,0 +1,34 @@
+<!--
+  ~ Copyright (C) 2023 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     https://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+
+<resources>
+    <string name="app_name">Characters</string>
+    <string name="hero1">Doom Slayer</string>
+    <string name="description1">Contra todo el mal que el Infierno pueda conjurar,
+        toda la maldad que la humanidad pueda producir, les enviaremos solo a ti.</string>
+    <string name="hero2">Kratos</string>
+    <string name="description2">No matter how many gods fall, there will
+        always be another who stands against me.</string>
+    <string name="hero3">Nathan Drake</string>
+    <string name="description3">Un hombre común una aventura extraordinaria.</string>
+    <string name="hero4">Hades</string>
+    <string name="description4">I knew you would be back, Spartan.</string>
+    <string name="hero5">Marcus Fenix</string>
+    <string name="description5">Los humanos estamos acostumbrados a la guerra.</string>
+    <string name="hero6">Joel Miller</string>
+    <string name="description6">Si de alguna manera, Dios me diera
+        otra oportunidad, lo haría todo de nuevo.</string>
+</resources>
